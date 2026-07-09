@@ -1,33 +1,16 @@
 {
   "name": "@ai-native-solutions/quine-cube-runner-sdk",
   "version": "1.0.0",
+  "description": "quine-cube-runner SDK · sovereign single-file library extracted from quine-cube-runner/index.html",
   "type": "module",
-  "description": "Sovereign SDK for Quine Cube Runner - 10 built-in quine templates, sandboxed runner, byte-diff verifier, mutation game, 6-face CSS 3D cube visualiser. Runs locally in browsers and Node.",
-  "main": "./src/index.js",
-  "types": "./src/index.d.ts",
-  "exports": {
-    ".":         { "types": "./src/index.d.ts", "import": "./src/index.js" },
-    "./quines":  "./src/quines.js",
-    "./runner":  "./src/runner.js",
-    "./verify":  "./src/verify.js",
-    "./mutate":  "./src/mutate.js",
-    "./cube":    "./src/cube.js"
-  },
-  "files": ["src/", "docs/", "examples/", "README.md", "LICENSE"],
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "files": ["src", "docs", "README.md", "LICENSE"],
   "scripts": {
-    "example": "node examples/quick-start.mjs"
+    "test": "node --test test/",
+    "smoke": "node examples/smoke.js"
   },
-  "keywords": [
-    "quine",
-    "self-replicating",
-    "sandbox",
-    "mutation-testing",
-    "css-3d",
-    "cube",
-    "sovereign",
-    "estate",
-    "ai-native-solutions"
-  ],
+  "keywords": ["quine-cube-runner", "sdk", "sovereign", "ai-native-solutions"],
   "author": "AI-Native Solutions",
   "license": "MIT",
   "repository": {
@@ -35,13 +18,7 @@
     "url": "https://github.com/sjgant80-hub/quine-cube-runner-sdk.git"
   },
   "homepage": "https://sjgant80-hub.github.io/quine-cube-runner-sdk/",
-  "bugs": {
-    "url": "https://github.com/sjgant80-hub/quine-cube-runner-sdk/issues"
-  },
   "publishConfig": {
     "access": "public"
-  },
-  "engines": {
-    "node": ">=18"
   }
 }
